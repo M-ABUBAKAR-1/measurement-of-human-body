@@ -1,0 +1,12 @@
+# Python
+backend/__pycache__/
+backend/uploads/
+backend/*.pdf
+backend/*.pt
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Environment
+.env
